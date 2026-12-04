@@ -1,6 +1,10 @@
 name: Release
 
+# Runs when a release is published on GitHub (or a v* tag is pushed) and
+# attaches the claude.ai upload zip to that release.
 on:
+  release:
+    types: [published]
   push:
     tags: ["v*"]
 
@@ -15,19 +19,25 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Resolve tag
+        id: tag
+        run: echo "name=${{ github.event.release.tag_name || github.ref_name }}" >> "$GITHUB_OUTPUT"
       - name: Check version matches tag
         run: |
           v=$(python -c "import sys; sys.path.insert(0,'skills/cardwright/scripts'); import cardwright; print(cardwright.__version__)")
-          test "v$v" = "${GITHUB_REF_NAME}"
+          test "v$v" = "${{ steps.tag.outputs.name }}"
       - name: Build the claude.ai upload zip
         run: |
           cd skills
           find cardwright -name "__pycache__" -prune -exec rm -rf {} +
           zip -r ../cardwright-skill.zip cardwright
-      - name: Publish release
+      - name: Attach to the release
         env:
           GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.tag.outputs.name }}
         run: |
-          gh release create "$GITHUB_REF_NAME" cardwright-skill.zip \
-            --title "Cardwright $GITHUB_REF_NAME" \
-            --notes "See CHANGELOG.md. Upload cardwright-skill.zip in claude.ai under Settings → Capabilities → Skills."
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" cardwright-skill.zip --clobber
+          else
+            gh release create "$TAG" cardwright-skill.zip --title "Cardwright $TAG" --notes-file CHANGELOG.md
+          fi
