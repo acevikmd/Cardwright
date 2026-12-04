@@ -1,0 +1,43 @@
+name: Card quality problem
+description: Claude made cards that are wrong, unfaithful, overloaded, or not worth having.
+labels: ["card quality"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        These reports improve the methodology. **Never paste copyrighted slides or exam questions.**
+        Paraphrase the source in one or two sentences, or invent an equivalent example.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem?
+      options:
+        - Fact not in the source / hallucination
+        - Scientifically wrong or over-generalised
+        - Two questions in one card / answer too long
+        - Answer leaks into another card
+        - Trivial card (not worth reviewing)
+        - Important fact missing
+        - Wrong card type (basic vs cloze)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: card
+    attributes:
+      label: The card (front / back)
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: What the source says (paraphrased)
+  - type: textarea
+    id: better
+    attributes:
+      label: What would have been better, and why?
+  - type: input
+    id: field
+    attributes:
+      label: Subject and language
+      placeholder: "e.g. biochemistry, English"

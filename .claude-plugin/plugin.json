@@ -1,0 +1,10 @@
+{
+  "name": "cardwright",
+  "version": "0.1.0",
+  "description": "Turns lecture slides, PDFs and notes into exam-focused Anki cards that stay faithful to the source, and updates existing decks without losing review history.",
+  "author": { "name": "Cardwright contributors" },
+  "homepage": "https://github.com/acevikmd/cardwright",
+  "repository": "https://github.com/acevikmd/cardwright",
+  "license": "MIT",
+  "keywords": ["anki", "flashcards", "spaced-repetition", "medical-education", "study"]
+}

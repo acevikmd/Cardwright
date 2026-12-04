@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cardwright"
+version = "0.1.0"
+description = "Source-faithful, exam-focused Anki cards with stable IDs: tools behind the Cardwright Claude skill."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Cardwright contributors" }]
+keywords = ["anki", "flashcards", "spaced-repetition", "claude", "agent-skills", "medical-education"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Intended Audience :: Education",
+  "Topic :: Education",
+  "Environment :: Console",
+]
+dependencies = []
+
+[project.optional-dependencies]
+apkg = ["genanki>=0.13"]
+pdf = ["pypdf>=4"]
+anki = ["anki>=25.2"]
+all = ["genanki>=0.13", "pypdf>=4", "anki>=25.2"]
+dev = ["genanki>=0.13", "pypdf>=4", "anki>=25.2", "pytest>=8", "ruff>=0.5", "python-pptx>=1.0", "python-docx>=1.1", "reportlab>=4"]
+
+[project.scripts]
+cw = "cardwright.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/acevikmd/cardwright"
+Issues = "https://github.com/acevikmd/cardwright/issues"
+Changelog = "https://github.com/acevikmd/cardwright/blob/main/CHANGELOG.md"
+
+[tool.setuptools]
+package-dir = { "" = "skills/cardwright/scripts" }
+packages = ["cardwright"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 140
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["UP031", "B905"]

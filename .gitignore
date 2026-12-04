@@ -1,0 +1,44 @@
+# ---- Private material: never commit (see SECURITY.md) ----
+*.pdf
+*.ppt
+*.pptx
+*.key
+*.odp
+*.doc
+*.docx
+*.odt
+*.apkg
+*.colpkg
+*.anki2
+*.anki21
+*.anki21b
+*.tsv
+*.csv
+*.zip
+cardwright.profile.md
+*.local.md
+private/
+input/
+work/
+materials/
+.env
+!tests/fixtures/**
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---- OS / editors ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

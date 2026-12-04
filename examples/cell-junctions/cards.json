@@ -1,0 +1,119 @@
+{
+  "cardwright": 1,
+  "deck": "Examples::Histology::Lecture 01 - Cell Junctions",
+  "notes": [
+    {
+      "guid": "A!XG(r5j7k",
+      "type": "basic",
+      "front": "What are the main transmembrane proteins of tight junctions?",
+      "back": "Claudins and occludin",
+      "source": {
+        "file": "source.md",
+        "page": 1,
+        "quote": "Their main transmembrane proteins are claudins and occludin."
+      }
+    },
+    {
+      "guid": "wiLNEzkT69",
+      "type": "basic",
+      "front": "Which junction seals the paracellular pathway between epithelial cells?",
+      "back": "Tight junction (zonula occludens)",
+      "source": {
+        "file": "source.md",
+        "page": 1,
+        "quote": "They seal the paracellular pathway"
+      }
+    },
+    {
+      "guid": "v}?!3dZuv+",
+      "type": "basic",
+      "front": "In the adherens junction, E-cadherin is linked to actin through which proteins?",
+      "back": "Catenins",
+      "source": {
+        "file": "source.md",
+        "page": 1,
+        "quote": "E-cadherin is linked through catenins to actin filaments"
+      }
+    },
+    {
+      "guid": "GwMtHv86lb",
+      "type": "cloze",
+      "text": "The cadherins of desmosomes are {{c1::desmoglein and desmocollin}}.",
+      "extra": "",
+      "source": {
+        "file": "source.md",
+        "page": 1,
+        "quote": "Their cadherins are desmoglein and desmocollin"
+      }
+    },
+    {
+      "guid": "A|IG:&X4B^",
+      "type": "basic",
+      "front": "Which plaque protein anchors desmosomes to intermediate filaments?",
+      "back": "Desmoplakin",
+      "source": {
+        "file": "source.md",
+        "page": 1,
+        "quote": "the plaque protein desmoplakin anchors them to intermediate filaments"
+      }
+    },
+    {
+      "guid": "DSLVnfjl`f",
+      "type": "basic",
+      "front": "Autoantibodies against which protein cause pemphigus vulgaris?",
+      "back": "Desmoglein 3",
+      "tags": [
+        "past-exam"
+      ],
+      "source": {
+        "file": "source.md",
+        "page": 1,
+        "quote": "in pemphigus vulgaris, autoantibodies against desmoglein 3"
+      }
+    },
+    {
+      "guid": "z5}d?Hx}$d",
+      "type": "basic",
+      "front": "Blister level: pemphigus vulgaris vs bullous pemphigoid?",
+      "back": "Pemphigus vulgaris: intraepidermal<br>Bullous pemphigoid: subepidermal",
+      "source": {
+        "file": "source.md",
+        "page": 1,
+        "quote": "which causes subepidermal blisters"
+      }
+    },
+    {
+      "guid": "E^XajL4<|x",
+      "type": "basic",
+      "front": "Which integrin binds laminin at the basal cell surface?",
+      "back": "Integrin α6β4",
+      "source": {
+        "file": "source.md",
+        "page": 1,
+        "quote": "Integrin alpha6 beta4 binds laminin"
+      }
+    },
+    {
+      "guid": "zEC7Z)LR1/",
+      "type": "cloze",
+      "text": "Each connexon of a gap junction is made of {{c1::six}} connexins.",
+      "extra": "",
+      "source": {
+        "file": "source.md",
+        "page": 1,
+        "quote": "Each connexon is made of six connexins."
+      }
+    },
+    {
+      "guid": "Ed5NBC%l<2",
+      "type": "basic",
+      "front": "Which connexin is the main connexin of the heart?",
+      "back": "Connexin 43",
+      "source": {
+        "file": "source.md",
+        "page": 1,
+        "quote": "Connexin 43 is the main connexin of the heart."
+      }
+    }
+  ]
+}

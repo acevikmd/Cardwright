@@ -1,0 +1,14 @@
+{
+  "name": "cardwright",
+  "owner": { "name": "Cardwright contributors" },
+  "metadata": {
+    "description": "Source-faithful, exam-focused Anki cards with stable IDs."
+  },
+  "plugins": [
+    {
+      "name": "cardwright",
+      "source": "./",
+      "description": "Turns lecture slides, PDFs and notes into exam-focused Anki cards that stay faithful to the source, and updates existing decks without losing review history."
+    }
+  ]
+}

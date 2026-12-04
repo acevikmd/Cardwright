@@ -1,0 +1,86 @@
+{
+  "cardwright": 1,
+  "deck": "Örnekler::Histoloji::Ders 01 - Hücre Bağlantıları",
+  "notes": [
+    {
+      "guid": "v=B7%rBAXj",
+      "type": "basic",
+      "front": "Sıkı bağlantının ana zar proteinleri nelerdir?",
+      "back": "Klaudinler ve okludin",
+      "source": {
+        "file": "source.md",
+        "page": 1,
+        "quote": "Ana zar proteinleri klaudinler ve okludindir."
+      }
+    },
+    {
+      "guid": "Cgo>Dy1DL>",
+      "type": "basic",
+      "front": "Zonula adherenste E-kadherin aktine hangi proteinler aracılığıyla bağlanır?",
+      "back": "Kateninler",
+      "source": {
+        "file": "source.md",
+        "page": 1,
+        "quote": "E-kadherin, kateninler aracılığıyla aktin filamentlerine bağlanır"
+      }
+    },
+    {
+      "guid": "w$:6uTq|h&",
+      "type": "basic",
+      "front": "Desmozomu ara filamentlere bağlayan plak proteini hangisidir?",
+      "back": "Desmoplakin",
+      "source": {
+        "file": "source.md",
+        "page": 1,
+        "quote": "Plak proteini desmoplakin bunları ara filamentlere bağlar"
+      }
+    },
+    {
+      "guid": "DeKdNq8N9v",
+      "type": "basic",
+      "front": "Pemfigus vulgariste otoantikorlar hangi proteini hedefler?",
+      "back": "Desmoglein 3",
+      "tags": [
+        "cikmis"
+      ],
+      "source": {
+        "file": "source.md",
+        "page": 1,
+        "quote": "pemfigus vulgariste desmoglein 3'e karşı oluşan otoantikorlar"
+      }
+    },
+    {
+      "guid": "Bz<42%2@u,",
+      "type": "basic",
+      "front": "Bül yerleşimi: pemfigus vulgaris ile büllöz pemfigoid arasındaki fark nedir?",
+      "back": "Pemfigus vulgaris: epidermis içinde<br>Büllöz pemfigoid: epidermis altında",
+      "source": {
+        "file": "source.md",
+        "page": 1,
+        "quote": "epidermis altında büller oluşur"
+      }
+    },
+    {
+      "guid": "FQ#m?u8BGE",
+      "type": "cloze",
+      "text": "Her konnekson {{c1::altı}} konneksinden oluşur.",
+      "extra": "",
+      "source": {
+        "file": "source.md",
+        "page": 1,
+        "quote": "Her konnekson altı konneksinden oluşur."
+      }
+    },
+    {
+      "guid": "wb5$*S`;^Y",
+      "type": "basic",
+      "front": "Kalbin başlıca konneksini hangisidir?",
+      "back": "Konneksin 43",
+      "source": {
+        "file": "source.md",
+        "page": 1,
+        "quote": "Kalbin başlıca konneksini konneksin 43'tür."
+      }
+    }
+  ]
+}
